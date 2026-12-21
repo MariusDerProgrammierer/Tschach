@@ -1,0 +1,7 @@
+Tschach benutzt freie Bausteine:
+- Pyodide (Python im Browser), Mozilla Public License 2.0, https://github.com/pyodide/pyodide
+- pygame-ce (Grafik), LGPL 2.1, https://github.com/pygame-community/pygame-ce
+- Schachfiguren von Colin M.L. Burnett ("Cburnett"), BSD-Lizenz / GFDL / GPL,
+  https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces
+- Schrift Nunito, SIL Open Font License (Nunito.txt)
+- Schrift Comic Neue, SIL Open Font License (ComicNeue.txt)
