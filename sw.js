@@ -3,20 +3,20 @@
 // DATEIEN wird von bauen.py eingetragen: Datei -> [Pruefsumme, Groesse].
 const DATEIEN = {
  "icon-180.png": [
-  "a4286d9d5ce5acb5",
-  11912
+  "5ad51a8d9d4e1f44",
+  17682
  ],
  "icon-512.png": [
-  "052207fb7946f6eb",
-  37169
+  "df4ec210c4c5b6ed",
+  42939
  ],
  "index.html": [
-  "20486f646a2bb393",
-  2714
+  "90fe95eb1ac392ae",
+  2891
  ],
  "manifest.webmanifest": [
-  "cd3670a64e20645f",
-  383
+  "86d6bea8a3ab86fd",
+  392
  ],
  "pyodide/pygame_ce-2.5.7-cp314-cp314-pyemscripten_2026_0_wasm32.whl": [
   "4113d62cc8dfabb1",
@@ -43,12 +43,12 @@ const DATEIEN = {
   2545550
  ],
  "spiel.zip": [
-  "39607810f539fe35",
-  2124012
+  "b2d1507ed9755912",
+  3144619
  ],
  "start.mjs": [
-  "96631cc51adfc60d",
-  5525
+  "fd3614f0aa763ff9",
+  9159
  ]
 };
 const LAGER = "tschach-dateien";
